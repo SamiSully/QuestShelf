@@ -43,7 +43,7 @@ Sami Suleiman
 
 - The Shelf information is stored locally in the browser rather than on a server.
 - Game are not scynchronizedd between browser or devices.
-- Advanced sorting, filtering, and game ratings are planned for future sprints.
+- Additional sorting options and game ratings are potepossible  future improvements.
 
 ## Sprint 2 Feeatures
 - Filters saved fames via play status
@@ -62,7 +62,7 @@ Node.js 22 or newer is recommended. There are no additional packages that are re
 
 In order to rune the automated test, just enter node --test in the terminal within the project folder
 
-The test include 1 automated tests that cover filtering, sorting, game removal, data preservation, and edge cases
+The project has included 11 automated tests that cover filtering, sorting, game removal, data preservation, and edge cases
 
 ## How to Test Sprint 2 features
 
@@ -74,5 +74,5 @@ The test include 1 automated tests that cover filtering, sorting, game removal, 
 
 ## Known Limitations 
 - The game dat is still stored in the users localStorgae 
-- User accounts and cloud storage are not able to currently be implemented
+- User accounts and cloud storage ahaven't been implemented
 The font requires and internet connecter to be able to load
